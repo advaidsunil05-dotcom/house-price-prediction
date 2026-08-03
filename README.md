@@ -1,19 +1,21 @@
 # 🏠 House Price Prediction App
 
-A Machine Learning web application that predicts house prices based on property details.
+A simple AI-powered House Price Prediction application built using **Python**, **Machine Learning**, and **Streamlit**. The application predicts house prices based on property features using a **Linear Regression** model.
 
 ## Features
 
-* Predict house prices
-* Interactive Streamlit web app
+* House price prediction
 * Linear Regression model
-* Real-time predictions
+* Interactive Streamlit web application
+* Real-time price prediction
 
 ## Technologies Used
 
 * Python
 * Pandas
 * NumPy
+* Matplotlib
+* Seaborn
 * Scikit-learn
 * Joblib
 * Streamlit
@@ -24,13 +26,26 @@ A Machine Learning web application that predicts house prices based on property 
 house-price-prediction/
 │
 ├── app.py
+├── House_Price_Prediction_AI.ipynb
 ├── house_price_model.pkl
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-## Run the Project
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/advaidsunil05-dotcom/house-price-prediction.git
+```
+
+Move to the project directory:
+
+```bash
+cd house-price-prediction
+```
 
 Install the required packages:
 
@@ -38,16 +53,37 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
-Start the application:
+## Run the Project
 
 ```bash
 streamlit run app.py
 ```
 
-## Live Demo
+## Notebook
 
-(https://house-price-prediction-mjxsmb3lfvquf2ztoqqzqu.streamlit.app/)
+The project includes **House_Price_Prediction_AI.ipynb**, which demonstrates:
+
+* Importing required libraries
+* Creating and exploring the dataset
+* Data visualization
+* Correlation analysis
+* Data preprocessing
+* Train-test split
+* Linear Regression model training
+* Model evaluation (MAE and R² Score)
+* House price prediction
+* Saving the trained model
+
+## Future Improvements
+
+* Location-based price prediction
+* Random Forest and XGBoost models
+* Interactive data visualizations
+* Property comparison
+* Real estate analytics dashboard
 
 ## Author
 
 **Advaid Sunil**
+
+GitHub: https://github.com/advaidsunil05-dotcom
