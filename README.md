@@ -2,6 +2,12 @@
 
 A simple AI-powered House Price Prediction application built using **Python**, **Machine Learning**, and **Streamlit**. The application predicts house prices based on property features using a **Linear Regression** model.
 
+## 🌐 Live Demo
+
+**Try the application here:**
+
+https://house-price-prediction-mjxsmb3lfvquf2ztoqqzqu.streamlit.app/
+
 ## Features
 
 * House price prediction
